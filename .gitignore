@@ -1,0 +1,18 @@
+# Python & virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Project-specific large assets (document in README why they are ignored)
+# These weights are obtained manually and placed alongside the project.
+detectefatigue.pkl
+shape_predictor_68_face_landmarks.dat
+
+# Distribution / build artifacts
+dist/
+build/
+*.egg-info/
